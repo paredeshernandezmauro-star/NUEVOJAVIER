@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encuesta de Experiencia</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .container {
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 16px;
+      max-width: 700px;
+      width: 100%;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 25px;
+      color: #333;
+    }
+    label {
+      font-weight: 600;
+      margin-top: 20px;
+      display: block;
+      color: #444;
+    }
+    select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 8px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+      transition: 0.3s;
+    }
+    select:focus, textarea:focus {
+      border-color: #5b8def;
+      box-shadow: 0 0 6px rgba(91,141,239,0.4);
+      outline: none;
+    }
+    textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+    button {
+      margin-top: 30px;
+      width: 100%;
+      padding: 14px;
+      font-size: 17px;
+      font-weight: bold;
+      color: white;
+      background: #5b8def;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #4a7adc;
+    }
+  </style>
+</head>
+<body>
+  <h1>Encuesta de Experiencia</h1>
+  <div class="container">
+    <form action="https://formsubmit.co/jaavimarin007@gmail.com" method="POST">
+  <input type="hidden" name="_next" value="https://paredeshernandezmauro-star.github.io/JAVIERRR/agradecimiento.html">
+
+  <label>¿En qué medida te has sentido inmerso/a en la experiencia?</label>
+  <select name="inmersion" required>
+    <option value="">Selecciona</option>
+    <option>Nada</option>
+    <option>Poco</option>
+    <option>Bastante</option>
+    <option>Mucho</option>
+  </select>
+
+  <label>¿El pasaje te permitió empatizar con lo que puede sentir una persona víctima?</label>
+  <select name="empatia" required>
+    <option value="">Selecciona</option>
+    <option>Sí</option>
+    <option>Más o menos</option>
+    <option>No</option>
+  </select>
+
+  <label>¿Qué parte del recorrido te impactó más (la soledad, el acoso, la reflexión final)?</label>
+  <textarea name="impacto" required></textarea>
+
+  <label>¿Crees que tu comportamiento o actitud cambiará después de este pasaje?</label>
+  <select name="cambio" required>
+    <option value="">Selecciona</option>
+    <option>Sí</option>
+    <option>No</option>
+    <option>No estoy seguro/a</option>
+  </select>
+  <label>Explica por qué:</label>
+  <textarea name="cambio_explicacion"></textarea>
+
+  <label>¿Fue clara la información sobre la ansiedad, la dismorfia corporal, las adicciones, la depresión y el suicidio?</label>
+  <select name="informacion" required>
+    <option value="">Selecciona</option>
+    <option>Sí</option>
+    <option>Más o menos</option>
+    <option>No</option>
+  </select>
+  <label>Indica puntos de mejora:</label>
+  <textarea name="informacion_mejora"></textarea>
+
+  <label>¿Recomendarías esta experiencia a otros compañeros/as o amigos/as?</label>
+  <select name="recomendar" required>
+    <option value="">Selecciona</option>
+    <option>Sí</option>
+    <option>No</option>
+  </select>
+  <label> Explica por qué:</label>
+  <textarea name="recomendar_explicacion"></textarea>
+
+  <label>¿Añadirías algún elemento o cambiarías algo en el recorrido?</label>
+  <textarea name="cambioRecorrido"></textarea>
+
+  <button type="submit">Enviar Encuesta</button>
+</form>
+  </div>
+</body>
+</html>
